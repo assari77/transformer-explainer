@@ -50,7 +50,7 @@ export const PRESET_PROMPTS = [
   {
     id: "feed",
     label: "Example 1",
-    text: "Every morning I feed",
+    text: "Every morning I feed my",
   },
   {
     id: "door",

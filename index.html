@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Transformer Explainer</title>
-  <link rel="stylesheet" href="styles.css?v=1.5" />
+  <link rel="stylesheet" href="styles.css?v=1.6" />
 </head>
 <body>
   <header class="app-header">
@@ -14,7 +14,7 @@
           <span></span><span></span><span></span><span></span>
         </div>
         <div>
-          <h1>Tinker With a <strong>Transformer</strong> <span id="app-version" class="version-badge">v1.5</span></h1>
+          <h1>Tinker With a <strong>Transformer</strong> <span id="app-version" class="version-badge">v1.6</span></h1>
           <p class="subtitle">Simple interactive next-token &amp; temperature explainer</p>
         </div>
       </div>
@@ -42,7 +42,7 @@
             class="sentence-input"
             placeholder="Type a partial sentence..."
             aria-label="Partial sentence"
-          >Every morning I feed</textarea>
+          >Every morning I feed my</textarea>
           <button id="btn-generate" class="control-pill-btn start-btn" title="Append the selected token to the sentence">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
               <path d="M8 5v14l11-7z"/>
@@ -54,7 +54,7 @@
           </button>
         </div>
         <div id="sentence-token-count" class="sentence-token-count">
-          Token count: <strong>4 tokens</strong>
+          Token count: <strong>5 tokens</strong>
         </div>
       </div>
 
@@ -172,6 +172,6 @@
     </aside>
   </main>
 
-  <script type="module" src="src/main.js?v=1.5"></script>
+  <script type="module" src="src/main.js?v=1.6"></script>
 </body>
 </html>

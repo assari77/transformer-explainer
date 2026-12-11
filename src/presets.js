@@ -48,14 +48,14 @@ export const VOCABULARY = [
 
 export const PRESET_PROMPTS = [
   {
-    id: "viz",
+    id: "feed",
     label: "Example 1",
-    text: "Data visualization empowers users to",
+    text: "Every morning I feed",
   },
   {
-    id: "ai",
+    id: "door",
     label: "Example 2",
-    text: "Artificial intelligence transforms how we",
+    text: "When I opened the door, I saw a",
   },
   {
     id: "cat",
